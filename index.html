@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0D1220" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="icon" type="image/png" href="/logo.jpg" />
+    <title>Spider Highway</title>
+  </head>
+  <body class="bg-[#0D1220] text-softWhite">
+    <div id="hud" class="fixed inset-0 pointer-events-none select-none">
+      <div class="absolute top-4 left-4 bg-black/30 px-4 py-2 rounded-lg backdrop-blur">
+        <div class="text-xs opacity-80">SCORE</div>
+        <div id="score" class="text-2xl font-bold">0</div>
+      </div>
+      <div class="absolute top-4 right-4 bg-black/30 px-4 py-2 rounded-lg backdrop-blur">
+        <div class="text-xs opacity-80">SPEED</div>
+        <div id="speed" class="text-2xl font-bold">0</div>
+      </div>
+      <div class="absolute bottom-6 left-1/2 -translate-x-1/2 w-2/3 h-3 bg-white/10 rounded-full overflow-hidden">
+        <div id="boostbar" class="h-full w-0 bg-[linear-gradient(90deg,#FF2B2B,#0B6CFF)]"></div>
+      </div>
+      <img src="/logo.jpg" class="absolute bottom-4 right-4 w-14 h-14 opacity-80" alt="logo" />
+    </div>
+    <canvas id="game"></canvas>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
